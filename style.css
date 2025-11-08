@@ -1,0 +1,36 @@
+#calculator {
+    width: 221px;
+    height:400px;
+    margin: 50px auto;
+    padding: 47px;
+    border: 2px solid #000;
+    border-radius: 10px;
+    background-color: #968f8f;
+    justify-content: center;
+    align-content: center;
+   
+}
+#input{
+    width: 100%;
+    height: 50px;
+    font-size: 24px;
+    text-align: right;
+    margin-bottom: 10px;
+    border: rgb(35, 32, 32);
+    border-radius: 5px;
+
+}
+.button-class{
+    display:flex ;
+    justify-content: center;
+    flex-wrap:wrap ;
+}
+.button {
+    width: 63px;
+    height: 50px;
+    margin: 5px ;
+    font-size: 28px;;
+    border-radius: 12px;
+    cursor: pointer;
+    
+}
